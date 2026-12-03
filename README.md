@@ -1,6 +1,6 @@
 <h1>ExpNo 4 : Implement A* search algorithm for a Graph</h1> 
-<h3>Name: Mohamed Sameem     </h3>
-<h3>Register Number:  212225040242         </h3>
+<h3>Name: Naveen Kumar V     </h3>
+<h3>Register Number:  212225040277       </h3>
 <H3>Aim:</H3>
 <p>To Implement A* Search algorithm for a Graph using Python 3.</p>
 <H3>Algorithm:</H3>
